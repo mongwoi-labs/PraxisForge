@@ -97,7 +97,7 @@ try:
         page.locator(".pf-library-controls").get_by_role("button",name="Clear").click()
         assert page.locator(".pf-library-card").count()==40
         page.screenshot(path=str(OUT/"knowledge-library.png"),full_page=True)
-        assert page.get_by_role("link",name="Explore free resource library ↗").get_attribute("href")=="https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library"
+        assert page.get_by_role("link",name="Explore free resource library ↗").get_attribute("href")=="https://mongwoi-labs.github.io/Tohkkhui-Learning-Hub/#library"
         page.locator('nav a[href="#curriculum"]').click()
         assert page.locator("#curriculumContent article").count()==8
         page.locator('#curriculumContent a[href="#curriculum/analytics"]').click()
